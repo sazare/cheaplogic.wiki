@@ -1,0 +1,145 @@
+#### 20180513(Sum)
+1. time3.cnf is a Madoka sample.
+ This asked me when their grief seed were born.
+ Some commented axioms have ge() literals. They cause undesirable solutions with same information.
+ These sensitive results caused for my goal that get all proofs' information.
+ The contralimit of simpleprover = 20 solve the problem.
+ just prover didn't search enough space.
+
+#### 20180512(Sat)
+Today, How describe something more complex. not yet finished...
+1. ml007.cnf remained unclear
+  - some axioms changes solution questionable.
+2. ml008.cnf contains fallen condition. ok
+3. time2.cnf When Maho Syojo becomes Majo. good.
+
+#### 20180507(Mon)
+1. remove evsluate_lits() because not used. by yesterday's work.
+
+#### 20180506(Sun)
+1. evaluate_lit called twice. Once enough?? enough!
+2. some samples according to the probability decision.
+  - an ambiguous case can be determined in ml006
+  - but other intensions are ignored. and reverse is in ml007
+  - Final answer depends on more facts -- ml008
+
+3. When variables declarations gone, the solutions are no sign for that... 
+4. in ml006.cnf, 'not comparing' were activated, the comparing can't be used.(problem)
+
+  - I think the proofs contained comparing may be intercepted with 'not comparing'
+  - Short proof is superior than long???
+  - let nsteps of simpleprover be 100, the solutions are same.
+  - Something happend what I didn't intended. 
+ 
+### 20180505(Sat)
+1. added prob00[01].cnf.
+  - They are problems of path finder with probability.
+  - 0 has single solution, 1 has 2 type of solutions.
+  - 01 proved 7 []. But all solutions are proved.
+  - I used times() but it can't be evaluated. So, the def in commons.fun is not used.
+
+2. I am considering an example of Prover with ML(analyze a picture).
+  1) A fact something like Party(a;0.5) comes from ML. where a is the picture.
+  2) There should be many statements with probability.
+  3) Then can the prover determined the most possible statement.
+  4) I need more concise examples.
+
+  - It was necessary that the resolvent has a literal as 1>0, it should be removed and make [] if possible.
+
+3. on writing 
+  - The range 'ge(x,0.5) and lt(x,0.9)' can't describe. Because it is an and.
+  - But probabilistic ambiguity is happened in ml004.cnf
+  - probability calculation must be investigated more.
+  - use between(x, low, high) function for 'low<=x && x<high)' practical...
+
+### 20180504(Fri)
+1. now '<common.fun' is effective.
+2. friend?.cnf
+   - transition rule +O(x,y),-O(y,z),+O(x,z) becomes neg conj -O(x,y),-O(y,z),-O(x,z) when I want to know y. 
+   - namely, any x,z exist y (F(x,y,z) = +O(x,y) and +O(y,z) and +O(x,z))
+   - for all combination of constants, -(exist x,y,z F(x,y,z)) should be correct.
+
+3. It is hard to generate a rule from finite axioms.
+   - Because axioms are incomplete.
+   - It is not enough to assure a rule.
+   - Then, check a rule is a better way to use the prover?
+     - ??
+
+### 20180503(Thu)
+1. Last night, I started to think about eval(litera;). It will be found another page.
+ - Is it important?
+2. now exist-vars is not renamed.
+ - printmgus() should be clearer.
+3. bug fix: < in cnf file
+ - because readclausefromfile() in <, interface (clss) to (clss, procs) changed.
+4. review to-do list.
+ 1) o eval -- implemented, but not clear how to use it.
+ 6) o exist-vars -- experiment.
+ 2) PR-graph and what is a whole information of axioms
+ 3) probability, time and eval
+ 4) -P{alpha()}-Q -- proc formula
+ 5) A language to write a prover and to write proofs.
+
+### 20180502(Wed)
+1. made evalon effective.
+ 1) eval(:-(ge(12,0))) became -1. Because -true is -1.
+ 2) < in cnf didn't work. (NYF)
+
+### 20180501(Tue)
+I investigated PR-graph and evaluation of ground term can evaluate.
+
+### 20180430(mon)
+In data008.cnf, it may fail to retrieve all info from axioms.
+It is OK. because the ignored clauses has +R-R pattern, tautology.
+I modified it as make a [] for another path.
+
+### 20180429(Sun)
+'Time' is the theme of yesterday.
+Have and Give relationship.
+How to express the time an event occurs and the duration while a state holds.
+
+No clear answer yet.
+
+At last night, I began to think about probability of statement.
+1) The "probability of logical connection" seems bad. Uncertain infer is not my want.
+2) Then, "probability of literal" I should consider.
+
+  a) "P(0.4; x)" means "P(x) is hold at probability 0.4". Is a good expression?
+
+
+### 20180428(Sat)
+In these few days, I added some primitive sample data.
+
+ - remind 1) Time(order) may good described.
+ - remind 2) Probability is difficult to write.
+---
+A problem(from yesterday) was printproofs1() shows too complicated mgu. 
+For solving it, I added functions printmgu*(). It shows only mgu without proofs.
+The last arg orig of it is a boolean. 
+If it was true, it shows original variagle in mgu. (maybe x or y)
+If it was false, it shows the renamed variable name. (maybe x_C1_R12 or something like that)
+Sample data021.cnf is good to show how the function works.
+
+ - remind 3) simpleprover() may have some bugs for proof maker.
+---
+[variable controle]
+Usually, a variable in a clause is any-binded. It can be renamed.
+My problem is how to get information from a set of axioms.
+The exist-variable plays important role for that. (Depends on how I write formulas, too)
+The exist-variable should be treated in another way.
+
+Now, I treated variables as below.
+ 1) Initially, variables are renamed with cid.
+ 2) In a new resolvent, the variables are renamed with rid.
+
+I called Disjoint Variable Condition(DVC) for no common variables in both parent clauses.
+And keep the DVC at resolvent created timing.
+
+The variable name is made as... 'x_cid_rid'
+where, x is the original name, cid is the input clause id, rid is the resolvent id.
+For removing an ambiguities, it is a way to give the name 'x_cid_rid1_rid2_rid3...', where rid_i is the all resolvent id on the proof path to this resolvent.
+But it makes variable name too complicated, So I chose my way.
+The ambiguity will occur, a clause was used twice in different proof steps of a resolvent. And some variables remained in the resolvent, then it has the same variables, but they should have different variable name in this way.
+
+
+
