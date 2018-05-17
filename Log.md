@@ -1,3 +1,8 @@
+#### 20180518(Fri)
+1. For study mgu morphism, make serial001.cnf.
+2. printmgus(,true) shows incorrect term f(y). fixed it. Caused by search and assign in origtermof() changed original term in args.
+3. The whole mgus in a proof is significant of the information's point of view.
+
 #### 20180513(Sum)
 1. time3.cnf is a Madoka sample.
  This asked me when their grief seed were born.
