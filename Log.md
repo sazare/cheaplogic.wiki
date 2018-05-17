@@ -3,6 +3,14 @@
 2. printmgus(,true) shows incorrect term f(y). fixed it. Caused by search and assign in origtermof() changed original term in args.
 3. The whole mgus in a proof is significant of the information's point of view.
 
+#### before 20180518
+1. move the repository everything to cheapproof.
+2. I studied 
+ 1) leval() means Inference System and Computaion System both make the proof.
+ 2) From a conjecture, follow a sub conjecture. It may help proof investigation. (Coq approach??)
+ 3) Some executable literals separates a big proof to small proofs.
+   This is showed by L0[L1,L2]{L3} L3 is executable is found by having julia definition.
+
 #### 20180513(Sum)
 1. time3.cnf is a Madoka sample.
  This asked me when their grief seed were born.
