@@ -16,6 +16,8 @@
 4. rundata.jl pass all. 
    time.cnf had a problem. Because it had no neg conj. It still be in investigation.
 
+**5. his001.cnf, nconj  = [Y].[-A(e,Y)], seems infinite loop. From e, no Y exists. It is a problem**
+
 #### 20180519(Sat)
 1. his001.cnf, pattern -P,-A,+A didn't browse up the tree. If add an axiom -A,-P,+A, it seems work.
    I can't find the reason yet.
@@ -175,6 +177,5 @@ where, x is the original name, cid is the input clause id, rid is the resolvent 
 For removing an ambiguities, it is a way to give the name 'x_cid_rid1_rid2_rid3...', where rid_i is the all resolvent id on the proof path to this resolvent.
 But it makes variable name too complicated, So I chose my way.
 The ambiguity will occur, a clause was used twice in different proof steps of a resolvent. And some variables remained in the resolvent, then it has the same variables, but they should have different variable name in this way.
-
 
 
