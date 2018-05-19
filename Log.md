@@ -1,3 +1,15 @@
+#### 20180519(Sun)
+1. I find the reason of problem his001.cnf yesterday.
+   repeat check cause such result.
+   the repeat pair check shut up the application of same pair, and the behind image of -P-A+A needs such reputation.
+   After I comment outed the check, intended solutions are gotten.
+2. The reputation check is important to remove irrelevant resolutions.
+3. Need more investigation.
+
+#### 20180519(Sat)
+1. his001.cnf, pattern -P,-A,+A didn't browse up the tree. If add an axiom -A,-P,+A, it seems work.
+   I can't find the reason yet.
+
 #### 20180518(Fri)
 1. For study mgu morphism, make serial001.cnf.
 2. printmgus(,true) shows incorrect term f(y). fixed it. Caused by search and assign in origtermof() changed original term in args.
