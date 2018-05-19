@@ -6,6 +6,9 @@
 2. The reputation check is important to remove irrelevant resolutions.
 3. Need more investigation.
 
+4. rundata.jl pass all. 
+   time.cnf had a problem. Because it had no neg conj. It still be in investigation.
+
 #### 20180519(Sat)
 1. his001.cnf, pattern -P,-A,+A didn't browse up the tree. If add an axiom -A,-P,+A, it seems work.
    I can't find the reason yet.
