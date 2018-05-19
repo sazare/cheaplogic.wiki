@@ -2,6 +2,9 @@
 * Now, it is difficult to write tests of simpleprover.
   How can I do it?
 * It seems to be unclear what is I wanted to know. Which variable's assignment is it?
+* My problem is to want to know almost all proofs of the axioms.
+  - It makes easy to be infinite loop. 
+
 
 1. I find the reason of problem his001.cnf yesterday.
    repeat check cause such result.
