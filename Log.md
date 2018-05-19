@@ -1,4 +1,7 @@
 #### 20180519(Sun)
+* Now, it is difficult to write tests of simpleprover.
+  How can I do it?
+
 1. I find the reason of problem his001.cnf yesterday.
    repeat check cause such result.
    the repeat pair check shut up the application of same pair, and the behind image of -P-A+A needs such reputation.
