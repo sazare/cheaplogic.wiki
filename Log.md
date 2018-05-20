@@ -4,7 +4,9 @@
 * It seems to be unclear what is I wanted to know. Which variable's assignment is it?
 * My problem is to want to know almost all proofs of the axioms.
   - It makes easy to be infinite loop. 
+
 *** How can I control the proofs generation.**
+  - Obviously, the repeat check is incorrect. Other ways to control the proving is needed.
 
 1. I find the reason of problem his001.cnf yesterday.
    repeat check cause such result.
