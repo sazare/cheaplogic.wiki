@@ -1,4 +1,8 @@
 #### 20180519(Sun)
+- PLAN
+  1) Make be able to test the solutions.
+  2) Make be able to examine the progress(resolvents) of proving.
+
 * Now, it is difficult to write tests of simpleprover.
   How can I do it?
 * It seems to be unclear what is I wanted to know. Which variable's assignment is it?
