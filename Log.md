@@ -1,3 +1,26 @@
+#### 20180524(Sun)
+- extended printcore include print_coreinfo()
+  - When after simpleproof, the core was extended, print_coreinfo() caused exception.
+    - because, lid L8_R10 has no cid. The lid is a literal executable. Maybe it is the reason.
+    - I skip isdefined predicates. 
+- in progress : pairmaker
+  - and added a code to play.jl(commented out all previous code... I forgot about them...)
+
+
+#### 20180523(Sat)
+- made a branch information_retreave for investigating it.
+  0. I made a branch because this function is not clear in my mind, and may affect the main.
+  1. For a proof = a resolvent, add a variable list with all leaves, and
+  2. apply mgu of step to it.
+  3. The result is not satisfiable. 
+  4. Maybe the substitution for variables to rid has not been applied.
+  5. continued.
+
+- In master branch, I have added pairmaker to analyze the proofs.
+  - Because this functions a independent originals.
+
+- and, added print_coreinfo() for analyze all type of symbols .
+
 #### 20180519(Sun)
 - PLAN
   1) Make be able to test the solutions.
@@ -185,5 +208,4 @@ where, x is the original name, cid is the input clause id, rid is the resolvent 
 For removing an ambiguities, it is a way to give the name 'x_cid_rid1_rid2_rid3...', where rid_i is the all resolvent id on the proof path to this resolvent.
 But it makes variable name too complicated, So I chose my way.
 The ambiguity will occur, a clause was used twice in different proof steps of a resolvent. And some variables remained in the resolvent, then it has the same variables, but they should have different variable name in this way.
-
 
