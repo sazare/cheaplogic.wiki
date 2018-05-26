@@ -5,6 +5,7 @@
     - I skip isdefined predicates. 
 - in progress : pairmaker
   - and added a code to play.jl(commented out all previous code... I forgot about them...)
+  - pairmakefromcore() get the every pairs and its mgus.
 
 
 #### 20180523(Sat)
