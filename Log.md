@@ -6,6 +6,9 @@
 - in progress : pairmaker
   - and added a code to play.jl(commented out all previous code... I forgot about them...)
   - pairmakefromcore() get the every pairs and its mgus.
+  - added printpvms(mhis001,chis001) for printing the (pair,vars,mgu)
+    - When the pair is in single clause, vars became duplication of same vars, the mgu became duplication.
+  - At this moment, I have no good insight from the mgu of the pairs...
 
 
 #### 20180523(Sat)
@@ -209,4 +212,3 @@ where, x is the original name, cid is the input clause id, rid is the resolvent 
 For removing an ambiguities, it is a way to give the name 'x_cid_rid1_rid2_rid3...', where rid_i is the all resolvent id on the proof path to this resolvent.
 But it makes variable name too complicated, So I chose my way.
 The ambiguity will occur, a clause was used twice in different proof steps of a resolvent. And some variables remained in the resolvent, then it has the same variables, but they should have different variable name in this way.
-
