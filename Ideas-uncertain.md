@@ -56,6 +56,6 @@ What what what?[20180530]
        
 
 Now
-*** C,C pattern resolution is incorrect.
-*** resolvent's variable rename's sigma is not remained, causes the infrmation  of the proof is disconnected.
+- C,C pattern resolution is incorrect.
+- resolvent's variable rename's sigma is not remained, causes the infrmation  of the proof is disconnected.
  
