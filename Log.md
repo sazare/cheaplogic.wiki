@@ -1,6 +1,15 @@
 #### 20180602(Sat)
 - in implementing information of proof.
+ - almost done. dop001.cnf seems good. 
+ - in his001.cnf, 
+   - as A(a,f) has no info. because it just refutable or no is the info.
+   - as A(f, Y) has info as Y is a follower. But some not conj doesn't make correct answer.
+   - and some answer is just variable. I will continue to investigate it.
+- In C x C -> R (a resolution with same clause with different literals), an rename should happen.
+  It is true in pairing context. But, in a proof start with not conj(unit), and linear resolution, it couldn't happen. Is it correct? In his001.cnf's some not conjs, some answers I expect didn't happen. It may be concerned...
+
 - in last week, I consider the possibility of the quantified vars as box.
+  - not finished.
 
 #### 20180525(Sun)
  [[Ideas uncertain]]
