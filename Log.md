@@ -1,3 +1,7 @@
+#### 20180602(Sat)
+- in implementing information of proof.
+- in last week, I consider the possibility of the quantified vars as box.
+
 #### 20180525(Sun)
  [[Ideas uncertain]]
 #### 20180524(Sun)
