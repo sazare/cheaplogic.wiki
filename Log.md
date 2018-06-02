@@ -1,3 +1,5 @@
+#### 20180525(Sun)
+ [[Ideas uncertain]]
 #### 20180524(Sun)
 - extended printcore include print_coreinfo()
   - When after simpleproof, the core was extended, print_coreinfo() caused exception.
