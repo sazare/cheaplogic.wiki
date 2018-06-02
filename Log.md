@@ -1,3 +1,10 @@
+#### 20180603(Sun)
+- Struggle the gap of between mgus and renames...
+  - change printatrace1() for investigating more detail.
+  - a problem: when [v1]R1, [v2]R2 -> [v3]R3, how the [v]'s are manipulated.
+    - now, [v1],[v2] are sequentially applied and added it to R3
+      - Obviously, it should be nonsense. 
+
 #### 20180602(Sat)
 - in implementing information of proof.
  - almost done. dop001.cnf seems good. 
