@@ -1,6 +1,6 @@
 
 [[Log]]
 
-[[Ideas]]
-[[Ideas uncertain]]
-[[Ideas 20180609]]
+- [[Ideas]]
+- [[Ideas uncertain]]
+- [[Ideas 20180609]]
