@@ -1,3 +1,9 @@
+#### 20180609(Sat)
+- I added a note to show how analyze the proofs. It is in progress, but I may forget it.
+- The last week, I thought...
+  1. A proving system over axioms dynamically can change.
+  2. If a relation p(x,y) and Rel(p,x,y) interchangeable, 'Logic' can have something special rather than 'computation', where Rel is a predicate for Relation. Is it true?
+
 #### 20180603(Sun)
 - Struggle the gap of between mgus and renames...
   - change printatrace1() for investigating more detail.
