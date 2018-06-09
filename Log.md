@@ -1,3 +1,36 @@
+#### 20180610(Sun)
+- In his001.cnf, the #3 below makes a proof make Y b.
+  Obviously, because U can't be renamed.
+```
+[Y].[-A(c,Y)] #?? d,e
+[x,U,z].[-A(x,U),-P(U,z),+A(x,z)] #3 -- no []
+[].[+P(a,b)]
+[].[+P(b,c)]
+[].[+P(c,d)]
+[].[+P(d,e)]
+[].[+P(e,f)]
+```
+If U was y, it can't be happened.
+
+* this is memo
+On the other hand, in his002.cnf, without U, the same things happened.
+```
+[Y].[-A(c,Y)]
+[x,y,z].[-A(x,y),-P(y,z),+A(x,z)]
+[].[+P(a,b)]
+[].[+P(b,c)]
+[].[+P(c,d)]
+[].[+P(b,e)]
+[].[+P(b,f)]
+
+#additional nodes
+[].[+P(c,f)]
+[].[+P(k,c)]
+```
+Uuum. Now it is not happened. 
+
+
+
 #### 20180609(Sat)
 - I added a note to show how analyze the proofs. It is in progress, but I may forget it.
 - The last week, I thought...
