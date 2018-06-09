@@ -12,7 +12,7 @@
 ```
 If U was y, it can't be happened.
 
-* this is memo
+* this is just memo. 
 On the other hand, in his002.cnf, without U, the same things happened.
 ```
 [Y].[-A(c,Y)]
