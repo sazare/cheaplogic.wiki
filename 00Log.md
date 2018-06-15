@@ -1,3 +1,23 @@
+#### 20180616(Sat)
+- In Machine learning especially image learning, what is recognized?
+  - What ML learned if it learned pictures of cats, moreover, the ML may distinguish a cat from others.
+  - ML just recognizes a picture as NxM pixcels. it should not recognize the cat itself in the picture.
+  - After training, ML says the picture is a cat, but it seems an illusion of human.
+- ML recognizes two picture's cats are same too. But it means the pictures are something same, not a same cat.
+  - For identified the cat, many information needed. If the picture is took same place and same time, the cat in the picture may be same. But it should not be enough. 
+    - ident001.cnf is a sample code for this situation.
+  - What is the definition of identical one. Especially for ML. (question)
+  - In a picture of a cat, for ML the cat image is not special. 
+  - What is 'identical' for ML? 
+    - If the camera is placed at a fixed position, the pictures of the camera perhaps have identical property.
+      - It may mean the same view from a same point.
+
+#### 20180615(Fri)
+- These days, I think about axioms be able to dynamically change.
+  - Given A_1, A_2, two sets of axiom, what is the relation of Th(A_1) and Th(A_2)? Where Th(A) is the set of all theorems of A.
+  - A_2 = A_1 - a_1 or = A_1 + a_1 and so on.
+  - Small number of axioms changes may be assumed.
+
 #### 20180610(Sun)
 - In his001.cnf, the #3 below makes a proof make Y b.
   Obviously, because U can't be renamed.
