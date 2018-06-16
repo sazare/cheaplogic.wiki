@@ -11,6 +11,9 @@
   - What is 'identical' for ML? 
     - If the camera is placed at a fixed position, the pictures of the camera perhaps have identical property.
       - It may mean the same view from a same point.
+- ident002.cnf, consider 'identical' with same place, near time, and high probability.
+  -- seems almost work.
+
 
 #### 20180615(Fri)
 - These days, I think about axioms be able to dynamically change.
