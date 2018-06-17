@@ -4,7 +4,7 @@
    - ML can create/simulate a Logic.
    - But, it takes costs.
    - So, Logic is a special meaning.
-2. 
+
 #### 20180616(Sat)
 - In Machine learning especially image learning, what is recognized?
   - What ML learned if it learned pictures of cats, moreover, the ML may distinguish a cat from others.
