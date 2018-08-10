@@ -1,3 +1,6 @@
+#### 20180811(JST)(Sat)
+1. now run on Julia1.0
+
 #### 20180617(Sun)
 1. (Hypothesis)
    - Logic is an important aspect of our thought, and AI.
