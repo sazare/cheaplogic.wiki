@@ -23,3 +23,4 @@ cheapのほうが遅くなっている。
 2. evalon==trueが有効な場合、resolutionよりevaluate_literalのほうが時間がかかっているのではないか
 　★要確認
 3. cheaplogicはnaiveより何倍も早くなってはいない。
+4. cheaplogicのほうが、gcの割合は大きくなっている
