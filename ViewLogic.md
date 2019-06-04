@@ -13,4 +13,6 @@ TODO:
 2. もとのliteralの引数が定数の場合、その定数がviewに反映されない。
 3. cancelまたは ViewのFactが -Pであるような場合
 4. lvarsof()がvarsof()と同じになっている。変数をliteralにあわせるには、標準literalが必要
+5. Viewに表示するラベルを持つものとして標準リテラル(Canonical literal)を作る
+
 
