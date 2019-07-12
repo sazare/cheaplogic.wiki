@@ -1,4 +1,5 @@
 * [[Factについて]]
+* [[ways to make Facts]]
 * [[00Log]]
 * [[00LogJ]]
 * [[見直す20181211]]
