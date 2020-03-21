@@ -1,7 +1,5 @@
 * [Unification and Substitution](https://github.com/sazare/cheaplogic/blob/master/Prover/docs/about_unification.md)
-* [[作業メモ]]
-* [[全体について]]
-* [[テーマ20191027]]
+
 * [[ViewLogic]]
 * [[ViewProver(20190825)]]
 * [[述語の分析(20190721)]]
@@ -9,6 +7,9 @@
 * [[ways to make Facts]]
 * [[00Log]]
 * [[00LogJ]]
+* [[作業メモ]]
+* [[全体について]]
+* [[テーマ20191027]]
 * [[見直す20181211]]
 * [[connjectureの意味]]
 * [[性能比較(naive,cheap)]]
