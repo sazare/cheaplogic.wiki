@@ -18,3 +18,12 @@
     * <e1:e2>の処理の中で、出現した変数のみをS記法のmguに残すかどうか。つまり、[x<-x]を許さないかどうか(Unification Theoryでは許していない)
 
 
+問題
+* alpha-unif-snot.lispを作ったが、disagreeをclosureにして、直前のペアの続きを継続できると良い(performance issue)
+* その場合は、ei*σ1は、残りの部分にだけ行えばよく、eiはpartial expressionになりそう。
+* できるか?
+
+観察
+* unificationで使う、e*sもm*sも、sは基本代入[s<-e] なので、難しい形をしていない。
+だが、最終的なmguの形とそれの適用方法はどうか?
+
