@@ -1,6 +1,7 @@
 * [Unification and Substitution](https://github.com/sazare/cheaplogic/blob/master/Prover/docs/about_unification.md)
 * [[code for unification]]
 * [unification and disagree and resolvent](https://github.com/sazare/cheaplogic/blob/master/Prover/docs/20200412unify.txt)
+* [[意図とテスト]]
 * [[ViewLogic]]
 * [[ViewProver(20190825)]]
 * [[述語の分析(20190721)]]
