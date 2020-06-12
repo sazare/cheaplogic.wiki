@@ -2,6 +2,7 @@
 * [[code for unification]]
 * [unification and disagree and resolvent](https://github.com/sazare/cheaplogic/blob/master/Prover/docs/20200412unify.txt)
 * [[意図とテスト]]
+* [[世界と真偽]]
 * [[ViewLogic]]
 * [[ViewProver(20190825)]]
 * [[述語の分析(20190721)]]
