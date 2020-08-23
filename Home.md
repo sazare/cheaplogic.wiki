@@ -2,6 +2,7 @@
 * [[code for unification]]
 * [unification and disagree and resolvent](https://github.com/sazare/cheaplogic/blob/master/Prover/docs/20200412unify.txt)
 * [[意図とテスト]]
+* [[0.5階述語prover]]
 * [[unificationの性能評価]]
 * [[ViewLogic]]
 * [[ViewProver(20190825)]]
