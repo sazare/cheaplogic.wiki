@@ -1,4 +1,4 @@
-
+* [[LogicApplication]]
 * [[Cake-Recipe]]
 * [[ES-LO20210402]]
 * [[方針2021/03]]
